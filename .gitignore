@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+
+# Modelos de Hugging Face, índices y tablas de pasajes: se descargan o se construyen
+/modelos/
+/datos/
+
+# Registros de cada sesión y audios de prueba
+/registros/*
+*.wav

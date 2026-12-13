@@ -1,0 +1,4 @@
+# Fin de línea LF en los archivos de texto. Los PDF y los Word son binarios y no se tocan.
+* text=auto eol=lf
+*.pdf binary
+*.docx binary
