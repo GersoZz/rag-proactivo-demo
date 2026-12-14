@@ -5,6 +5,8 @@ ctranslate2==4.9.2
 av==15.1.0
 onnxruntime==1.32.0
 sounddevice==0.5.6
+# Memoria pico de la sesión (demo_voz.py)
+psutil==7.2.2
 numpy==2.5.5
 
 # Embedding: mismas versiones que rag-proactivo-experimentos (requirements-lock.txt)
