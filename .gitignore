@@ -7,4 +7,6 @@ __pycache__/
 
 # Registros de cada sesión y audios de prueba
 /registros/*
+# salvo las sesiones que cita la tesis
+!/registros/sesion_20261212_220717.jsonl
 *.wav
