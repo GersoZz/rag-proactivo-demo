@@ -1,0 +1,43 @@
+id,documento,pagina,pregunta,respuesta,clave,tambien
+H01,Estatuto DSC UNCI.pdf,2,¿Cuál es el quórum de la Asamblea General?,"La mitad más uno; en segunda convocatoria, un tercio tras 30 minutos",mitad más uno,
+H02,Estatuto DSC UNCI.pdf,3,¿Cuándo empieza y termina el mandato de la Junta Directiva?,Del 1 de abril al 31 de marzo del año siguiente,empieza el 1 de abril,
+H03,Estatuto DSC UNCI.pdf,5,¿Qué mayoría se necesita para remover a un integrante de la Junta?,Dos tercios en Asamblea extraordinaria,dos tercios,
+H04,Estatuto DSC UNCI.pdf,6,¿Qué se necesita para ser miembro activo?,Seis meses de participación y tres eventos con evaluación favorable,al menos tres eventos,
+H05,Estatuto DSC UNCI.pdf,8,¿Qué gastos necesitan la aprobación de la Junta?,Los mayores a 500 soles,mayor a 500 soles,Reglamento interno DSC UNCI v2.1.docx#3;Acta de reunión de Junta N° 3 - 20-09-2026.docx#3
+H06,Acta de reunión de Junta N° 1 - 06-09-2026.docx,1,¿Qué día se reúne la Junta en el ciclo 2026-2?,Los domingos a las 9:00 p. m. por Discord,domingos a las 9:00 p. m.,
+H07,Acta de reunión de Junta N° 1 - 06-09-2026.docx,1,¿Cuántas vacantes de voluntarios se aprobaron?,46 vacantes en total,46 vacantes,
+H08,Acta de reunión de Junta N° 2 - 13-09-2026.docx,1,¿Con cuántos votos se aprobó el reglamento interno?,7 votos a favor y 1 abstención,7 votos a favor,
+H09,Acta de reunión de Junta N° 2 - 13-09-2026.docx,2,¿Cuántos equipos entregaron proyecto en el hackatón anterior?,18 de 31 equipos inscritos,solo 18 entregaron,
+H10,Acta de reunión de Junta N° 3 - 20-09-2026.docx,2,¿A cuánto se venden los polos a los miembros?,35 soles para miembros y 40 para el público,35 soles,Manual del voluntario DSC UNCI.pdf#2
+H11,Acta de reunión de Junta N° 3 - 20-09-2026.docx,2,¿Qué ofrece NubeAndina a los ganadores del hackatón?,1000 dólares en créditos de nube por integrante y un taller,"1,000 dólares",Bases Hackatón DSC UNCI 2027.pdf#5
+H12,Acta de reunión de Junta N° 3 - 20-09-2026.docx,3,¿Cuál fue el presupuesto de la Semana de Mujeres en Tecnología?,"1,200 soles","1,200 soles",Plan de Capacitaciones 2026-2.docx#2;Informe Semana de Mujeres en Tecnología 2026.pdf#2;Informe económico de Tesorería - tercer trimestre 2026.txt#2
+H13,Acta de reunión de Junta N° 4 - 27-09-2026.docx,2,¿Cuánto costaron los stickers para los voluntarios?,90 soles por 60 stickers,90 soles,
+H14,Acta de reunión de Junta N° 5 - 04-10-2026.docx,1,¿Cuánto dura el pitch en el hackatón según lo aprobado por la Junta?,Cinco minutos más tres de preguntas,pitch de cinco minutos,Bases Hackatón DSC UNCI 2027.pdf#4
+H15,Acta de reunión de Junta N° 5 - 04-10-2026.docx,2,¿Cuántos pedidos de polos hubo en los primeros días de preventa?,23 pedidos en tres días,23 pedidos,
+H16,Reglamento interno DSC UNCI v2.1.docx,1,¿Cuántos minutos de tolerancia hay en las reuniones?,Diez minutos; tres tardanzas equivalen a una falta,tolerancia de diez minutos,Acta de reunión de Junta N° 2 - 13-09-2026.docx#1
+H17,Reglamento interno DSC UNCI v2.1.docx,2,¿Cada cuánto se cambian las contraseñas del Club?,Cada seis meses y cuando alguien deja la Junta,cada seis meses,
+H18,Reglamento interno DSC UNCI v2.1.docx,3,¿Qué asistencia mínima se necesita para el certificado de un taller?,80 %,asistencia mínima del 80,Acta de reunión de Junta N° 2 - 13-09-2026.docx#1;Plan de Capacitaciones 2026-2.docx#2
+H19,Reglamento interno DSC UNCI v2.1.docx,3,¿En qué plazo se pide un reembolso?,Siete días con boleta o factura,plazo máximo de siete días,Acta de reunión de Junta N° 2 - 13-09-2026.docx#1;Playbook de organización DSC UNCI 2026-2027.pdf#6
+H20,Reglamento interno DSC UNCI v2.1.docx,4,¿Cuántos días hay para presentar descargos ante una denuncia?,Cinco días hábiles,cinco días hábiles,
+H21,Playbook de organización DSC UNCI 2026-2027.pdf,1,¿Quién es el docente asesor del Club?,El Mg. Félix Ormeño Vargas,Félix Ormeño Vargas,
+H22,Playbook de organización DSC UNCI 2026-2027.pdf,1,¿Quién asume las tareas de Empleabilidad?,Relaciones Públicas y Alianzas,Empleabilidad,
+H23,Playbook de organización DSC UNCI 2026-2027.pdf,3,¿Quién lidera el squad de datos?,Valeria Ponce Lázaro,Squad Datos,
+H24,Playbook de organización DSC UNCI 2026-2027.pdf,5,¿En cuántos días se sube el informe de un evento?,Diez días,plazo de diez días,
+H25,Plan de Capacitaciones 2026-2.docx,1,¿Qué taller se dicta el 7 de noviembre?,SQL práctico con PostgreSQL,SQL práctico con PostgreSQL,
+H26,Plan de Marketing y Diseño 2026-2.docx,1,¿A qué hora se publican los posts del Club?,A las 7:00 p. m.,7:00 p. m.,
+H27,Plan de Marketing y Diseño 2026-2.docx,2,¿Con cuánta anticipación se piden las piezas de un evento?,72 horas,72 horas de anticipación,
+H28,Plan de Relaciones Públicas y Alianzas 2026-2027.pdf,1,¿Cuánto cuesta el paquete de patrocinio Oro?,"2,000 soles","2,000 soles",
+H29,Plan de Relaciones Públicas y Alianzas 2026-2027.pdf,2,¿Cuándo se envía un recordatorio a una empresa que no responde?,"A los diez días, una sola vez",un único recordatorio,
+H30,Informe Semana de Mujeres en Tecnología 2026.pdf,2,¿Cuánto se gastó en la Semana de Mujeres en Tecnología?,"1,140 soles","1,140 soles",
+H31,Informe Semana de Mujeres en Tecnología 2026.pdf,3,¿Cuántos certificados se emitieron en la Semana de Mujeres en Tecnología?,143 certificados digitales,143 certificados,
+H32,Informe Jornada de bienvenida de voluntarios 2026-2.pdf,1,¿Cuántos voluntarios asistieron a la jornada de bienvenida?,47 de 64 inscritos,Inscritos en la convocatoria,
+H33,Bases Hackatón DSC UNCI 2027.pdf,2,¿Hasta cuándo hay inscripciones para el hackatón?,Hasta el 28 de febrero de 2027 a las 11:59 p. m.,28 de febrero,Acta de reunión de Junta N° 5 - 04-10-2026.docx#1
+H34,Bases Hackatón DSC UNCI 2027.pdf,4,¿Qué peso tiene el impacto en la evaluación del hackatón?,30 %,Impacto,
+H35,Bases Hackatón DSC UNCI 2027.pdf,5,¿Cuál es el premio del primer puesto?,"3,000 soles y créditos de NubeAndina","3,000 soles",Acta de reunión de Junta N° 5 - 04-10-2026.docx#1
+H36,Proceso de reserva del auditorio del CITED.txt,1,¿Con cuánta anticipación se pide el auditorio del CITED?,15 días hábiles; 30 días para el permiso especial,15 días hábiles,Plan de Relaciones Públicas y Alianzas 2026-2027.pdf#2
+H37,Proceso de reserva del auditorio del CITED.txt,1,¿Cuántas personas caben en el auditorio del CITED?,180 personas sentadas,180 personas,
+H38,Solicitud de laboratorio FISS - talleres 2026-2.pdf,1,¿A quién se dirigió la carta para pedir el laboratorio?,Al Dr. Raúl Espinoza Quintana,Raúl Espinoza Quintana,
+H39,Manual del voluntario DSC UNCI.pdf,1,¿Cuántas horas a la semana dedica un voluntario?,Alrededor de cuatro horas,cuatro horas a la semana,
+H40,Manual del voluntario DSC UNCI.pdf,2,¿Qué promedio se necesita para una evaluación favorable?,3.5 o más,3.5 o más,
+H41,Informe económico de Tesorería - tercer trimestre 2026.txt,1,¿Cuál era el saldo del Club al 30 de septiembre?,"2,340 soles","2,340 soles",Acta de reunión de Junta N° 3 - 20-09-2026.docx#3
+H42,Informe económico de Tesorería - tercer trimestre 2026.txt,1,¿Cuánto se recaudó con el Data Day?,820 soles por 82 entradas,820 soles,
